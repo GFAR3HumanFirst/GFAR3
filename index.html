@@ -1,9 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GFAR3 Controlled Website Deployment Candidate RP020</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>GFAR³ | RP023 Controlled WebShell Candidate</title>
 <style>
 :root{--bg:#f7f8fa;--panel:#fff;--text:#182026;--muted:#5c6770;--line:#d8dee4;--nav:#0f3b2f;--accent:#1f6f59;--prot:#216e39;--cand:#1f6feb;--research:#8250df;--recover:#b86200;--review:#6e7781;--focus:#0969da}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}a{color:inherit}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:99}.site-head{background:var(--panel);border-bottom:1px solid var(--line)}.identity{max-width:1200px;margin:auto;padding:18px 20px 12px}.brand{font-size:1.65rem;font-weight:800}.tag{font-weight:700;color:var(--accent)}.promise{color:var(--muted)}nav{background:var(--nav);color:#fff}.nav-inner{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:4px;padding:6px 12px}.group{position:relative}.group>button{border:0;background:transparent;color:#fff;font-weight:800;padding:11px 12px;border-radius:6px}.group>button:focus-visible,.group>button:hover{outline:2px solid #fff;outline-offset:-2px}.menu{display:none;position:absolute;z-index:20;min-width:270px;background:#fff;color:var(--text);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 24px #0002;padding:8px}.group.open .menu{display:block}.menu a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;padding:8px;border-radius:5px}.menu a:hover,.menu a:focus-visible{background:#eef3f1;outline:2px solid var(--focus)}main{max-width:1100px;margin:28px auto;padding:0 20px}.notice,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.notice{border-left:5px solid var(--cand)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px;margin-top:18px}.card h2{margin:0 0 8px;font-size:1.1rem}.card ul{padding-left:20px}.chip{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:800;border:1px solid currentColor;border-radius:999px;padding:2px 7px;white-space:nowrap}.prot{color:var(--prot)}.cand{color:var(--cand)}.research{color:var(--research)}.recover{color:var(--recover)}.review{color:var(--review)}footer{margin-top:36px;background:#e9eeec;padding:28px 20px}.foot{max-width:1100px;margin:auto}.foot a{margin-right:16px}button{font:inherit}@media(max-width:700px){.nav-inner{display:block}.group>button{width:100%;text-align:left}.menu{position:static;box-shadow:none;margin:0 6px 6px}.identity{padding-top:14px}.brand{font-size:1.4rem}}
 
@@ -14,33 +15,36 @@
 .chip{white-space:normal}.card li{margin:7px 0}.card .chip{margin-left:5px}.card{overflow-wrap:anywhere}
 @media(max-width:700px){.actions{display:block}.action{display:block;margin:9px 0}}
 </style>
-</head>
+<style>details.rp023-depth{margin-top:1rem;padding:0.8rem 1rem;background:#f0f6f3;border-left:4px solid #23654e;border-radius:6px}details.rp023-depth summary{cursor:pointer;font-weight:700;color:#164c3a}details.rp023-depth summary:focus-visible{outline:3px solid #d28700;outline-offset:3px}</style><style>.rpnav{display:flex;flex-wrap:wrap;gap:.65rem;padding:1rem;background:#103d30}.rpnav a{color:white!important;font-weight:700;padding:.55rem .7rem;border:1px solid #b4d7c8;border-radius:5px;text-decoration:none}.rpnav a:focus-visible{outline:3px solid orange}.rpnav a:hover{background:#27654f}.rpnote{padding:1rem;border-left:4px solid #c48100;background:#fff7e7}</style><style id="navfix02">.gf-nav02{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;padding:.8rem max(1rem,3vw);background:#103c2f;font:700 clamp(.8rem,1.1vw,1rem)/1.4 system-ui,Arial,sans-serif}.gf-nav02 a{display:inline-block;padding:.65rem .75rem;color:#fff!important;text-decoration:none;border-radius:5px}.gf-nav02 a:hover,.gf-nav02 a:focus-visible{background:#286b51;outline:2px solid #fff;outline-offset:1px}.gf-nav02 a[aria-current="page"]{background:#27654f}.gf-related02{padding:.65rem 3vw;background:#e7f0ec;font:600 1rem/1.6 system-ui,Arial,sans-serif}.gf-related02 a{color:#124e3a;margin-right:1.1rem}.gf-use02{max-width:1050px;margin:2rem auto;padding:1.5rem;font:1.08rem/1.65 system-ui,Arial,sans-serif}.gf-use02 h1,.gf-use02 h2{color:#123f32}.gf-use02 .action{display:inline-block;background:#135c46;color:white;padding:.75rem 1rem;border-radius:5px}.gf-use02 .note{border-left:5px solid #c48100;background:#fff7e7;padding:1rem}</style></head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-head">
-  <div class="identity"><div class="brand">GFAR³</div><div class="tag">Human First. We Not Me.</div><div class="promise">The Future Remains Open.</div><div>A nonprofit initiative for human-centered progress.</div></div>
-  <nav aria-label="Primary"><div class="nav-inner" id="nav"></div></nav>
+<div class="identity"><div class="brand">GFAR³</div><div class="tag">Human First. We Not Me.</div><div class="promise">The Future Remains Open.</div><div>A nonprofit initiative for human-centered progress.</div></div>
+
 </header>
-<main id="content">
-  <div class="notice"><strong>Controlled website deployment candidate RP020. Not a production release. HOME and LEARN link to packaged candidate pages; complete original protected page sources remain unauthenticated.</strong> This page is a navigation and status guide, not the recovered seven-page website. Protected GFAR³ page wording has not been reconstructed. Public links require fresh verification before release.</div>
-  <h1>GFAR³ | Find your starting point</h1>
-  <p>Human First. We Not Me. The Future Remains Open. Explore what is available for public testing, and see which website areas remain in development or source recovery.</p>
-  <div class="actions" aria-label="Existing public destinations">
-    <a class="action" href="https://gfar3humanfirst.github.io/GFAR3/" target="_blank" rel="noopener noreferrer">Open existing public GFAR³ site (recheck pending)</a>
-    <a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSfjee5W86khkJ9nbRRoc47p5uM5jiJ2cQXPH_CyBn5iFkcfPA/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Open public Test GFAR³ Google Form (recheck pending)</a>
-  </div>
-  <p class="status-note">These are historically verified public destinations. The Google Form is separate from the guided examination. Opening a link does not mean this candidate has passed its publication checks.</p>
-  <div class="grid" id="overview" aria-label="GFAR3 website areas and statuses"></div>
-  <h2>Status legend</h2>
-  <p><span class="chip prot">PROTECTED CONTENT / SOURCE RECOVERY</span> Approved material whose exact page source is not yet authenticated.</p>
-  <p><span class="chip cand">CANDIDATE / IN DEVELOPMENT</span> Proposed public page or capability, not approved as complete.</p>
-  <p><span class="chip research">RESEARCH</span> Investigative material, not adopted doctrine.</p>
-  <p><span class="chip recover">CONTROLLED TESTING</span> A separately tested candidate, not a production-qualified public tool.</p>
-  <p><span class="chip review">PLANNED / NOT YET AVAILABLE</span> Informational destination without a live page.</p>
-  <h2>Publication and preservation status</h2>
-  <p>Publication HOLD. The original Phase 1 shell, protected pages, and integrated examination remain unchanged. Missing source recovery and the independent backup, desktop, phone, keyboard and approval checks are tracked separately.</p>
+<nav id="nav" aria-label="Six-area expandable GFAR3 navigation" class="nav-inner"></nav>
+<main id="content"><p class="notice">RP023 controlled derivative. Pledge publication, live analytics and original Portable GFAR³ for AI download remain pending verification.</p>
+<div class="notice"><strong>Controlled website deployment candidate RP020. Not a production release. HOME and LEARN link to packaged candidate pages; complete original protected page sources remain unauthenticated.</strong> This page is a navigation and status guide, not the recovered seven-page website. Protected GFAR³ page wording has not been reconstructed. Public links require fresh verification before release.</div>
+<h1>GFAR³ | Find your starting point</h1>
+<p>Human First. We Not Me. The Future Remains Open. Explore what is available for public testing, and see which website areas remain in development or source recovery.</p>
+<div aria-label="Existing public destinations" class="actions">
+<a class="action" href="https://gfar3humanfirst.github.io/GFAR3/" rel="noopener noreferrer" target="_blank">Open existing public GFAR³ site (recheck pending)</a>
+<a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSfjee5W86khkJ9nbRRoc47p5uM5jiJ2cQXPH_CyBn5iFkcfPA/viewform?usp=publish-editor" rel="noopener noreferrer" target="_blank">Open public Test GFAR³ Google Form (recheck pending)</a>
+</div>
+<p class="status-note">These are historically verified public destinations. The Google Form is separate from the guided examination. Opening a link does not mean this candidate has passed its publication checks.</p>
+<div aria-label="GFAR3 website areas and statuses" class="grid" id="overview"></div>
+<h2>Status legend</h2>
+<p><span class="chip prot">PROTECTED CONTENT / SOURCE RECOVERY</span> Approved material whose exact page source is not yet authenticated.</p>
+<p><span class="chip cand">CANDIDATE / IN DEVELOPMENT</span> Proposed public page or capability, not approved as complete.</p>
+<p><span class="chip research">RESEARCH</span> Investigative material, not adopted doctrine.</p>
+<p><span class="chip recover">CONTROLLED TESTING</span> A separately tested candidate, not a production-qualified public tool.</p>
+<p><span class="chip review">PLANNED / NOT YET AVAILABLE</span> Informational destination without a live page.</p>
+<section aria-label="Historical WebShell access" class="notice" id="historical-webshell"><h2>Historical WebShell &amp; website development</h2><p><a href="GFAR3_WebShell_RP023_PreChange_Snapshot.html">Open preserved RP023 WebShell snapshot (before this surgical addition)</a></p><p class="status-note">This is a snapshot of the available RP023 WebShell, not the authenticated original Phase 1 WebShell. Earlier RP020, RP021 and RP022 checkpoints remain separate and unchanged.</p></section>
+<p id="historical-ai-candidate"><a href="GFAR3_Moral_Immune_System_Clipboard_Surgical_Candidate_04.html">Moral Immune System and Portable GFAR for AI (historical Candidate 8.1 extract)</a> <strong>HISTORICAL CANDIDATE</strong></p>
+<h2>Publication and preservation status</h2>
+<p>Publication HOLD. The original Phase 1 shell, protected pages, and integrated examination remain unchanged. Missing source recovery and the independent backup, desktop, phone, keyboard and approval checks are tracked separately.</p>
 </main>
-<footer><div class="foot"><strong>GFAR³</strong><br>Human First. We Not Me.<br>The Future Remains Open.<p><span>Controlled website candidate RP020</span> | <span>Publication HOLD</span> | <span>Unfinished content remains candidate or source-recovery material</span></p></div></footer>
+<footer><div class="foot"><strong>GFAR³</strong><br/>Human First. We Not Me.<br/>The Future Remains Open.<p><span>Controlled website candidate RP020</span> | <span>Publication HOLD</span> | <span>Unfinished content remains candidate or source-recovery material</span></p></div></footer>
 <script>
 (()=>{
 const root=document.getElementById('nav'),overview=document.getElementById('overview');
@@ -49,22 +53,23 @@ const guidedExamUrl='https://gfar3humanfirst.github.io/GFAR3/GFAR3_Integrated_Ac
 const learnPreviewUrl='learn.html';
 const homePreviewUrl='home.html';
 const groups=[
-['START',[['HOME','CANDIDATE PREVIEW / CONTENT HOLD']]],
-['UNDERSTAND',[['LEARN GFAR³','CANDIDATE PREVIEW / CONTENT HOLD'],['DREAM BIG','PROTECTED CONTENT / SOURCE RECOVERY'],['OUR FUTURE','PROTECTED CONTENT / SOURCE RECOVERY'],['ABOUT GFAR³','CANDIDATE / IN DEVELOPMENT']]],
+['START / HOME',[['HOME','CANDIDATE PREVIEW / CONTENT HOLD']]],
+['UNDERSTAND / LEARN',[['LEARN GFAR³','CANDIDATE PREVIEW / CONTENT HOLD'],['DREAM BIG','PROTECTED CONTENT / SOURCE RECOVERY'],['OUR FUTURE','PROTECTED CONTENT / SOURCE RECOVERY'],['ABOUT GFAR³','CANDIDATE / IN DEVELOPMENT']]],
 ['USE',[['Guided TEST GFAR³','CONTROLLED TESTING'],['Portable tools','PLANNED / NOT YET AVAILABLE']]],
-['PARTICIPATE',[['HELP BUILD IT','PROTECTED CONTENT / SOURCE RECOVERY'],['PLEDGE','CANDIDATE / IN DEVELOPMENT'],['WHERE GFAR³ MAY BE WRONG','CANDIDATE / IN DEVELOPMENT']]],
+['PARTICIPATE / HELP BUILD IT',[['HELP BUILD IT','PROTECTED CONTENT / SOURCE RECOVERY'],['PLEDGE','CANDIDATE / IN DEVELOPMENT'],['WHERE GFAR³ MAY BE WRONG','CANDIDATE / IN DEVELOPMENT']]],
 ['EXPLORE',[['HUMAN ABUNDANCE','RESEARCH'],['RIGHT TO RECOVER','PROTECTED CONTENT / SOURCE RECOVERY'],['POWER & ACCOUNTABILITY','CANDIDATE / IN DEVELOPMENT'],['CORRUPTIBLE GUARDIAN','PROTECTED CONTENT / SOURCE RECOVERY'],['DOCTRINE DRIFT','CANDIDATE / IN DEVELOPMENT'],['STRESS TESTS & CASES','RESEARCH'],['GOVERNANCE & DELIBERATION','RESEARCH'],['AI / MORAL IMMUNE SYSTEM','RESEARCH']]],
 ['VERIFY',[['CURRENT STATUS','CANDIDATE / IN DEVELOPMENT'],['VERSION & CHANGE HISTORY','CANDIDATE / IN DEVELOPMENT'],['CRITICISM & DISSENT','CANDIDATE / IN DEVELOPMENT'],['CONCEPT / SOURCE RECORD','CANDIDATE / IN DEVELOPMENT'],['SOURCES','CANDIDATE / IN DEVELOPMENT']]]];
 function chip(status){const span=document.createElement('span');span.className='chip '+(status.startsWith('PROTECTED')?'prot':status.startsWith('CANDIDATE')?'cand':status==='RESEARCH'?'research':status==='CONTROLLED TESTING'?'recover':'review');span.textContent=status;return span}
 function close(g,focus){g.classList.remove('open');const b=g.querySelector('button');b.setAttribute('aria-expanded','false');if(focus)b.focus()}
 groups.forEach(([name,items],gi)=>{
 const g=document.createElement('div');g.className='group';const b=document.createElement('button');b.type='button';b.textContent=name;b.setAttribute('aria-expanded','false');const m=document.createElement('div');m.className='menu';m.id='menu'+gi;b.setAttribute('aria-controls',m.id);
-items.forEach(([label,status])=>{const item=document.createElement('div');item.className='status-item';if(name==='USE'&&label==='Guided TEST GFAR³'){const link=document.createElement('a');link.href=guidedExamUrl;link.textContent=label;item.append(link,chip(status))}else if(name==='START'&&label==='HOME'){const link=document.createElement('a');link.href=homePreviewUrl;link.textContent=label+' (HOME visitor candidate 0.3)';item.append(link,chip(status))}else if(name==='UNDERSTAND'&&label==='LEARN GFAR³'){const link=document.createElement('a');link.href=learnPreviewUrl;link.textContent=label+' (candidate 0.2 preview)';item.append(link,chip(status))}else if(Object.prototype.hasOwnProperty.call(pageRoutes,label)){const link=document.createElement('a');link.href=pageRoutes[label];link.textContent=label+' (visitor candidate)';item.append(link,chip('CANDIDATE / CONTENT REVIEW'))}else{const strong=document.createElement('strong');strong.textContent=label;item.append(strong,chip(status))}m.append(item)});
+items.forEach(([label,status])=>{const item=document.createElement('div');item.className='status-item';if(name==='USE'&&label==='Guided TEST GFAR³'){const link=document.createElement('a');link.href=guidedExamUrl;link.textContent=label;item.append(link,chip(status))}else if(name.startsWith('START')&&label==='HOME'){const link=document.createElement('a');link.href=homePreviewUrl;link.textContent=label+' (HOME visitor candidate 0.3)';item.append(link,chip(status))}else if(name.startsWith('UNDERSTAND')&&label==='LEARN GFAR³'){const link=document.createElement('a');link.href=learnPreviewUrl;link.textContent=label+' (candidate 0.2 preview)';item.append(link,chip(status))}else if(Object.prototype.hasOwnProperty.call(pageRoutes,label)){const link=document.createElement('a');link.href=pageRoutes[label];link.textContent=label+' (visitor candidate)';item.append(link,chip('CANDIDATE / CONTENT REVIEW'))}else{const strong=document.createElement('strong');strong.textContent=label;item.append(strong,chip(status))}m.append(item)});
 b.addEventListener('click',()=>{const opening=!g.classList.contains('open');document.querySelectorAll('.group.open').forEach(other=>close(other,false));if(opening){g.classList.add('open');b.setAttribute('aria-expanded','true')}});g.append(b,m);root.append(g);
-const card=document.createElement('section');card.className='card';const heading=document.createElement('h2');heading.textContent=name;card.append(heading);const ul=document.createElement('ul');items.forEach(([label,status])=>{const li=document.createElement('li');if(name==='USE'&&label==='Guided TEST GFAR³'){const link=document.createElement('a');link.href=guidedExamUrl;link.textContent=label;li.append(link,document.createTextNode(' '),chip(status))}else if(name==='START'&&label==='HOME'){const link=document.createElement('a');link.href=homePreviewUrl;link.textContent=label+' (HOME visitor candidate 0.3)';li.append(link,document.createTextNode(' '),chip(status))}else if(name==='UNDERSTAND'&&label==='LEARN GFAR³'){const link=document.createElement('a');link.href=learnPreviewUrl;link.textContent=label+' (candidate 0.2 preview)';li.append(link,document.createTextNode(' '),chip(status))}else if(Object.prototype.hasOwnProperty.call(pageRoutes,label)){const link=document.createElement('a');link.href=pageRoutes[label];link.textContent=label+' (visitor candidate)';li.append(link,document.createTextNode(' '),chip('CANDIDATE / CONTENT REVIEW'))}else{li.append(document.createTextNode(label+' '),chip(status))}ul.append(li)});card.append(ul);overview.append(card);
+const card=document.createElement('section');card.className='card';const heading=document.createElement('h2');heading.textContent=name;card.append(heading);const ul=document.createElement('ul');items.forEach(([label,status])=>{const li=document.createElement('li');if(name==='USE'&&label==='Guided TEST GFAR³'){const link=document.createElement('a');link.href=guidedExamUrl;link.textContent=label;li.append(link,document.createTextNode(' '),chip(status))}else if(name.startsWith('START')&&label==='HOME'){const link=document.createElement('a');link.href=homePreviewUrl;link.textContent=label+' (HOME visitor candidate 0.3)';li.append(link,document.createTextNode(' '),chip(status))}else if(name.startsWith('UNDERSTAND')&&label==='LEARN GFAR³'){const link=document.createElement('a');link.href=learnPreviewUrl;link.textContent=label+' (candidate 0.2 preview)';li.append(link,document.createTextNode(' '),chip(status))}else if(Object.prototype.hasOwnProperty.call(pageRoutes,label)){const link=document.createElement('a');link.href=pageRoutes[label];link.textContent=label+' (visitor candidate)';li.append(link,document.createTextNode(' '),chip('CANDIDATE / CONTENT REVIEW'))}else{li.append(document.createTextNode(label+' '),chip(status))}ul.append(li)});card.append(ul);overview.append(card);
 });
 document.addEventListener('click',e=>{document.querySelectorAll('.group.open').forEach(g=>{if(!g.contains(e.target))close(g,false)})});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.group.open').forEach(g=>close(g,true))});
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fa9cde41fe7b49a696211cd61231a312"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
